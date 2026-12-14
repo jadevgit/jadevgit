@@ -16,8 +16,8 @@ I build software. Currently putting Python knowledge into a book that actually m
 
 ## About Me
 
-- 📖 **Building:** A Python programming book aimed at school-age learners for revision.
-- 🔧 **Learning:** Systems programming in C and C++ — going closer to the metal
+- 📖 **Building:** C Based Learning Projects
+- 🔧 **Learning:** Systems programming in C
 - 🌍 **Based in:** London, UK
 - 📬 **Reach me:** [jacktolan.com](https://jacktolan.com) or via the badges below
 
@@ -37,11 +37,6 @@ I build software. Currently putting Python knowledge into a book that actually m
   <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/C-ffffff?style=for-the-badge&logo=c&logoColor=A8B9CC">
   <img alt="C" src="https://img.shields.io/badge/C-0d1117?style=for-the-badge&logo=c&logoColor=A8B9CC">
 </picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/C++-0d1117?style=for-the-badge&logo=cplusplus&logoColor=00599C">
-  <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/C++-ffffff?style=for-the-badge&logo=cplusplus&logoColor=00599C">
-  <img alt="C++" src="https://img.shields.io/badge/C++-0d1117?style=for-the-badge&logo=cplusplus&logoColor=00599C">
-</picture>
 
 **Tools & Editors**
 
@@ -51,9 +46,9 @@ I build software. Currently putting Python knowledge into a book that actually m
   <img alt="Zed" src="https://img.shields.io/badge/Zed-0d1117?style=for-the-badge&logo=zedindustries&logoColor=ffffff">
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=F05032">
-  <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Git-ffffff?style=for-the-badge&logo=git&logoColor=F05032">
-  <img alt="Git" src="https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=F05032">
+  <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Neovim-0d1117?style=for-the-badge&logo=neovim&logoColor=57A143">
+  <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Neovim-ffffff?style=for-the-badge&logo=neovim&logoColor=57A143">
+  <img alt="Neovim" src="https://img.shields.io/badge/Neovim-0d1117?style=for-the-badge&logo=neovim&logoColor=57A143">
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Linux-0d1117?style=for-the-badge&logo=linux&logoColor=FCC624">
