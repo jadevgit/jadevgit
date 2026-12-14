@@ -6,7 +6,7 @@
   <img alt="Typing SVG" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=28&duration=3000&pause=800&color=FFFFFF&background=0D111700&center=true&vCenter=true&multiline=false&width=600&height=60&lines=Hi+I'm+Jack;London%2C+UK;Always+learning">
 </picture>
 
-**London, UK** · Python · C · C++
+**London, UK** · Python · C
 
 I build software. Currently putting Python knowledge into a book that actually makes sense for students.
 
